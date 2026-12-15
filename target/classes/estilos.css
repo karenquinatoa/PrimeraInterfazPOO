@@ -1,0 +1,73 @@
+.root-login {
+    -fx-background-color: linear-gradient(to bottom, #e9b0f7, #b3efe0);
+}
+
+.titulo {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.icono-usuario {
+    -fx-shape: "M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z";
+    -fx-background-color: white;
+    -fx-min-width: 48;
+    -fx-pref-width: 48;
+    -fx-max-width: 48;
+    -fx-min-height: 48;
+    -fx-pref-height: 48;
+    -fx-max-height: 48;
+}
+
+.icono-correo, .icono-clave {
+    -fx-background-color: #34649b;
+    -fx-min-width: 18;
+    -fx-pref-width: 18;
+    -fx-max-width: 18;
+    -fx-min-height: 18;
+    -fx-pref-height: 18;
+    -fx-max-height: 18;
+}
+
+.icono-correo {
+    -fx-shape: "M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z";
+}
+
+.icono-clave {
+    -fx-shape: "M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z";
+}
+
+.campo {
+    -fx-background-color: transparent;
+    -fx-border-color: #34649b;
+    -fx-border-width: 0 0 1.5 0;
+    -fx-text-fill: #34649b;
+    -fx-prompt-text-fill: #6c8db5;
+}
+
+.campo:focused {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-border-color: #2a5282;
+    -fx-border-width: 0 0 2 0;
+}
+
+.boton {
+    -fx-background-color: #34649b;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 0;
+    -fx-pref-width: 200;
+    -fx-pref-height: 34;
+    -fx-cursor: hand;
+}
+
+.boton:hover {
+    -fx-background-color: #2a5282;
+}
+
+.mensaje {
+    -fx-text-fill: #5b2a86;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
